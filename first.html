@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 1</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fff;
+    }
+
+   
+    header {
+      display: flex;
+      justify-content: space-between; 
+      align-items: center;
+      background-color: #84c225; 
+      padding: 10px 40px;
+    }
+
+    .logo {
+      font-size: 36px;
+      font-weight: bold;
+      color: white;
+    }
+
+    .logo span {
+      color: #dff1c7; 
+      font-weight: normal;
+    }
+
+    nav {
+      display: flex;
+      gap: 10px; 
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 3px;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #6aa01d;
+      font-weight: bold;
+    }
+
+   
+    main {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      padding: 30px 40px;
+    }
+
+    .image-block {
+      background-color: #84c225;
+      height: 250px;
+    }
+
+    .text-block {
+      font-size: 16px;
+      line-height: 1.5;
+      color: #333;
+    }
+
+    .text-block h2 {
+      color: #555;
+    }
+
+   
+    .news {
+      padding: 20px 40px;
+    }
+
+    .news h2 {
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+    }
+
+    .news-item {
+      border: 1px solid #ffffff;
+      padding: 10px;
+      text-align: left;
+    }
+
+    .news-item .img {
+      background-color: #84c225;
+      height: 120px;
+      margin-bottom: 10px;
+    }
+
+    .news-item h3 {
+      font-size: 15px;
+      color: #4d4a4a;
+      margin-bottom: 5px;
+    }
+
+    .news-item p {
+      font-size: 13px;
+      color: #666;
+      margin: 0 0 10px;
+    }
+
+    footer {
+      background-color: #f0f0f0;
+      text-align: center;
+      padding: 15px;
+      color: #ad0000;
+      font-size: 14px;
+      border-top: 1px solid #ccc;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">BIO<span>life</span></div>
+    <nav>
+      <a>Home</a>
+      <a>Services</a>
+      <a>News</a>
+      <a>About</a>
+      <a>Contact</a>
+      <a>Block Regions</a>
+      <a>Typography</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="image-block"></div>
+    <div class="text-block">
+      <h2>Mauris sodales placerat massa</h2>
+      <p>Suspndisse in dui velit, vel fermentum eros. Nullam blandit ipsum sed sem ullamcorper ac fermentum urna ullamcorper. Nunc pellentesque tristique sollicitudin. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aenean eu vehicula risus.</p>
+    </div>
+  </main>
+
+  <section class="news">
+    <h2>News</h2>
+    <div class="news-grid">
+      <div class="news-item">
+        <div class="img"></div>
+        <h3>Vestibulum sed ipsum primis</h3>
+        <p>10.11.2011</p>
+        <p>Vestibulum ante ipsum primis in faucibus orci luctus</p>
+        <a>read more »</a>
+      </div>
+      <div class="news-item">
+        <div class="img"></div>
+        <h3>Phasellus purus orci</h3>
+        <p>10.11.2011</p>
+        <p>In id ullamcorper lectus. Donec ac tempus nibh</p>
+        <a>read more »</a>
+      </div>
+      <div class="news-item">
+        <div class="img"></div>
+        <h3>Praesent adipiscing lacus</h3>
+        <p>10.11.2011</p>
+        <p>Lorem ipsum dolor sit amet, adipiscing elit</p>
+        <a>read more »</a>
+      </div>
+      <div class="news-item">
+        <div class="img"></div>
+        <h3>Mauris vel dui ante</h3>
+        <p>13.09.2011</p>
+        <p>Mauris vel dui ante, ac porta neque</p>
+        <a>read more »</a>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
